@@ -667,7 +667,7 @@ export default function App() {
           <ShieldCheckIcon />
 
           <div>
-            <h2>CouncilFlow</h2>
+            <h2>SmartDocs</h2>
             <small>Invoice Management</small>
           </div>
         </div>
